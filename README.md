@@ -1,6 +1,5 @@
-
-<div align="center">
-  <img src="./profile-banner.png" width="100%" alt="Aisha Shaikh"/>
+ <div align="center">
+  <img src="./profile-banner.png" width="100%" alt="Aisha Shaikh - Developer Profile"/>
 </div>
 
 <h2 align="center">Aisha Shaikh</h2>
@@ -39,10 +38,10 @@
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=cpp,c,python,mysql,html,css,figma,ai,ps&perline=5" />
+
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
 
 </div>
 
@@ -53,5 +52,3 @@
 **Thanks for visiting my profile!**
 
 </div>
-
-
