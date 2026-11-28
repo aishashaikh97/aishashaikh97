@@ -33,6 +33,7 @@
 
 ---
 
+
 ## Languages & Tools
 
 <div align="center">
@@ -41,7 +42,15 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva"/>
+<img
+  src="https://cdn.simpleicons.org/canva/00C4CC"
+  width="65"
+  height="65"
+  alt="Canva"
+/>
+
+<br/>
+<b>Canva</b>
 
 </div>
 
