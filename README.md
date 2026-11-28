@@ -1,5 +1,5 @@
  <div align="center">
-  <img src="./profile-banner.png" width="100%" alt="Aisha Shaikh - Developer Profile"/>
+  <img src="./profile-banner.png" width="100%" alt="Aisha Shaikh"/>
 </div>
 
 <h2 align="center">Aisha Shaikh</h2>
@@ -10,8 +10,9 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/-aisha-shaikh-203418354)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](YOUR_INSTAGRAM_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aisha-shaikh-203418354/)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aishasassyyy?jplx=MWxxeGE5eDJ0ajB4Ng%3D%3D&utm_source=qr)
 
 </div>
 
@@ -33,8 +34,6 @@
 
 ---
 
-
-
 ## Languages & Tools
 
 <div align="center">
@@ -43,9 +42,9 @@
 
 <br/><br/>
 
-<img src="./canva.svg" width="65" alt="Canva"/>
-</div>
+<img src="./canva.svg" width="55" height="55" alt="Canva"/>
 
+</div>
 
 ---
 
